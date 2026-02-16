@@ -1,0 +1,337 @@
+.InnerBanner_inner_banner_wrap__qfZB7 {
+    position: relative;
+    min-height: 1px;
+    overflow: hidden
+}
+
+.InnerBanner_inner_banner_wrap__qfZB7 .InnerBanner_banner_image__H0L91 img {
+    height: 100% !important;
+    width: 100% !important;
+    -o-object-fit: cover;
+    object-fit: cover
+}
+
+.InnerBanner_inner_banner_wrap__qfZB7 .InnerBanner_banner_content__0HVEt {
+    position: absolute;
+    bottom: 100px;
+    left: calc(var(--container_left_space))
+}
+
+@media only screen and (max-width:1199px) {
+    .InnerBanner_inner_banner_wrap__qfZB7 .InnerBanner_banner_content__0HVEt {
+        bottom: 70px
+    }
+}
+
+@media only screen and (max-width:767px) {
+    .InnerBanner_inner_banner_wrap__qfZB7 .InnerBanner_banner_content__0HVEt {
+        text-align: center;
+        bottom: 50px
+    }
+}
+
+@media(max-width:767px) {
+    .CommonForm_formBox__YbFN1 {
+        flex-wrap: wrap
+    }
+}
+
+.CommonForm_formBox__YbFN1 .CommonForm_formContent__wrLvm {
+    width: 40%;
+    position: relative;
+    margin-top: 10px
+}
+
+@media(max-width:991px) {
+    .CommonForm_formBox__YbFN1 .CommonForm_formContent__wrLvm {
+        width: 48%
+    }
+}
+
+@media(max-width:767px) {
+    .CommonForm_formBox__YbFN1 .CommonForm_formContent__wrLvm {
+        width: 100%
+    }
+}
+
+.CommonForm_formBox__YbFN1 .CommonForm_formContent__wrLvm h4 {
+    padding-left: 10%
+}
+
+@media(max-width:991px) {
+    .CommonForm_formBox__YbFN1 .CommonForm_formContent__wrLvm h4 {
+        padding-left: 10%
+    }
+}
+
+.CommonForm_formBox__YbFN1 .CommonForm_formContent__wrLvm .CommonForm_descBox__vRPzj .CommonForm_icon__zIccS {
+    width: 10%
+}
+
+@media(max-width:991px) {
+    .CommonForm_formBox__YbFN1 .CommonForm_formContent__wrLvm .CommonForm_descBox__vRPzj .CommonForm_icon__zIccS {
+        width: 12%
+    }
+}
+
+.CommonForm_formBox__YbFN1 .CommonForm_formContent__wrLvm .CommonForm_descBox__vRPzj .CommonForm_text__IgvGI {
+    width: 75%
+}
+
+@media(max-width:1199px) {
+    .CommonForm_formBox__YbFN1 .CommonForm_formContent__wrLvm .CommonForm_descBox__vRPzj .CommonForm_text__IgvGI {
+        width: 88%
+    }
+}
+
+@media(max-width:767px) {
+    .CommonForm_formBox__YbFN1 .CommonForm_formContent__wrLvm .CommonForm_descBox__vRPzj .CommonForm_text__IgvGI {
+        width: 80%
+    }
+}
+
+.CommonForm_formBox__YbFN1 .CommonForm_formContent__wrLvm .CommonForm_lady__3wSTW {
+    width: 100%;
+    position: absolute;
+    bottom: 0
+}
+
+@media(max-width:767px) {
+    .CommonForm_formBox__YbFN1 .CommonForm_formContent__wrLvm .CommonForm_lady__3wSTW {
+        display: none
+    }
+}
+
+.CommonForm_formBox__YbFN1 .CommonForm_formContent__wrLvm .CommonForm_lady__3wSTW img {
+    margin: 0 auto
+}
+
+.CommonForm_formBox__YbFN1 .CommonForm_formFields__L1F7H {
+    width: 50%;
+    margin-bottom: 60px
+}
+
+@media(max-width:767px) {
+    .CommonForm_formBox__YbFN1 .CommonForm_formFields__L1F7H {
+        width: 100%
+    }
+}
+
+.CommonForm_formBox__YbFN1 .CommonForm_formFields__L1F7H .CommonForm_fieldDesc__Q8Eza {
+    width: 80%
+}
+
+@media(max-width:991px) {
+    .CommonForm_formBox__YbFN1 .CommonForm_formFields__L1F7H .CommonForm_fieldDesc__Q8Eza {
+        width: 100%
+    }
+}
+
+.CommonForm_formBox__YbFN1 .CommonForm_formFields__L1F7H .CommonForm_label__edSx1 {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 6px
+}
+
+.CommonForm_formBox__YbFN1 .CommonForm_formFields__L1F7H .CommonForm_formGroup__hx8KE {
+    margin-bottom: 20px
+}
+
+.CommonForm_formBox__YbFN1 .CommonForm_formFields__L1F7H .CommonForm_input__mvPR5 {
+    width: 100%;
+    padding: 10px 20px;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    background-color: var(--color_white);
+    font-size: 18px;
+    line-height: 1.4;
+    font-weight: 500;
+    font-family: var(--font_secondary)
+}
+
+@media(max-width:991px) {
+    .CommonForm_formBox__YbFN1 .CommonForm_formFields__L1F7H .CommonForm_input__mvPR5 {
+        font-size: 16px
+    }
+}
+
+.CommonForm_formBox__YbFN1 .CommonForm_formFields__L1F7H .CommonForm_textarea__mlgZE {
+    width: 100%;
+    padding: 10px 20px;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    background-color: var(--color_white);
+    font-size: 18px;
+    line-height: 1.4;
+    font-weight: 500;
+    font-family: var(--font_secondary);
+    resize: none
+}
+
+@media(max-width:991px) {
+    .CommonForm_formBox__YbFN1 .CommonForm_formFields__L1F7H .CommonForm_textarea__mlgZE {
+        font-size: 16px
+    }
+}
+
+.CommonForm_formBox__YbFN1 .CommonForm_formFields__L1F7H .CommonForm_button__4mSGp {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 20px;
+    cursor: pointer
+}
+
+.CommonForm_formBox__YbFN1 .error {
+    font-size: 13px;
+    font-family: var(--font_secondary);
+    color: red;
+    display: block
+}
+
+.PartnerForm_partner_wrap__Sr_h9 {
+    background-color: var(--color_white);
+    position: relative
+}
+
+.PartnerForm_partner_wrap__Sr_h9 .PartnerForm_strip__gZnRl {
+    position: absolute;
+    top: -20px;
+    left: 0;
+    width: 100%
+}
+
+@media only screen and (max-width:991px) {
+    .PartnerForm_partner_wrap__Sr_h9 .PartnerForm_strip__gZnRl {
+        top: -10px
+    }
+}
+
+@media only screen and (max-width:767px) {
+    .PartnerForm_partner_wrap__Sr_h9 .PartnerForm_strip__gZnRl {
+        top: -5px
+    }
+}
+
+.PartnerForm_partner_wrap__Sr_h9 .PartnerForm_strip__gZnRl img {
+    width: 100%
+}
+
+@media(max-width:767px) {
+    .PartnerForm_partner_wrap__Sr_h9 .PartnerForm_PartnerForm__xZmn3 {
+        flex-wrap: wrap
+    }
+}
+
+.PartnerForm_partner_wrap__Sr_h9 .PartnerForm_PartnerForm__xZmn3 .PartnerForm_formContent__IzXlR {
+    width: 40%
+}
+
+@media(max-width:767px) {
+    .PartnerForm_partner_wrap__Sr_h9 .PartnerForm_PartnerForm__xZmn3 .PartnerForm_formContent__IzXlR {
+        width: 100%;
+        margin-bottom: 30px
+    }
+}
+
+.PartnerForm_partner_wrap__Sr_h9 .PartnerForm_PartnerForm__xZmn3 .PartnerForm_formFields__HQhnS {
+    width: 50%
+}
+
+@media(max-width:767px) {
+    .PartnerForm_partner_wrap__Sr_h9 .PartnerForm_PartnerForm__xZmn3 .PartnerForm_formFields__HQhnS {
+        width: 100%
+    }
+}
+
+.PartnerForm_partner_wrap__Sr_h9 .PartnerForm_PartnerForm__xZmn3 .PartnerForm_formFields__HQhnS .PartnerForm_label__iOJPw {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 6px
+}
+
+.PartnerForm_partner_wrap__Sr_h9 .PartnerForm_PartnerForm__xZmn3 .PartnerForm_formFields__HQhnS .PartnerForm_formGroup__rMaRy {
+    margin-bottom: 20px
+}
+
+.PartnerForm_partner_wrap__Sr_h9 .PartnerForm_PartnerForm__xZmn3 .PartnerForm_formFields__HQhnS .PartnerForm_input__ekr5a {
+    width: 100%;
+    padding: 10px 20px;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    background-color: var(--color_sand_white);
+    font-size: 18px;
+    line-height: 1.4;
+    font-weight: 500;
+    font-family: var(--font_secondary)
+}
+
+@media(max-width:991px) {
+    .PartnerForm_partner_wrap__Sr_h9 .PartnerForm_PartnerForm__xZmn3 .PartnerForm_formFields__HQhnS .PartnerForm_input__ekr5a {
+        font-size: 16px
+    }
+}
+
+.PartnerForm_partner_wrap__Sr_h9 .PartnerForm_PartnerForm__xZmn3 .PartnerForm_formFields__HQhnS .PartnerForm_textarea__rx6W7 {
+    width: 100%;
+    padding: 10px 20px;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    background-color: var(--color_sand_white);
+    font-size: 18px;
+    line-height: 1.4;
+    font-weight: 500;
+    font-family: var(--font_secondary);
+    resize: none
+}
+
+@media(max-width:991px) {
+    .PartnerForm_partner_wrap__Sr_h9 .PartnerForm_PartnerForm__xZmn3 .PartnerForm_formFields__HQhnS .PartnerForm_textarea__rx6W7 {
+        font-size: 16px
+    }
+}
+
+.PartnerForm_partner_wrap__Sr_h9 .PartnerForm_PartnerForm__xZmn3 .PartnerForm_formFields__HQhnS .PartnerForm_button__iDzG_ {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 20px;
+    cursor: pointer
+}
+
+.PartnerForm_partner_wrap__Sr_h9 .PartnerForm_PartnerForm__xZmn3 .error {
+    font-size: 13px;
+    font-family: var(--font_secondary);
+    color: red;
+    display: block
+}
+
+.Contact_ContactPage__fRTNN .Contact_contactBox__fABQL {
+    position: relative;
+    background-color: var(--color_secondary)
+}
+
+.Contact_ContactPage__fRTNN .Contact_contactBox__fABQL .Contact_strip__zESCv {
+    position: absolute;
+    top: -20px;
+    left: 0;
+    width: 100%
+}
+
+@media only screen and (max-width:991px) {
+    .Contact_ContactPage__fRTNN .Contact_contactBox__fABQL .Contact_strip__zESCv {
+        top: -10px
+    }
+}
+
+@media only screen and (max-width:767px) {
+    .Contact_ContactPage__fRTNN .Contact_contactBox__fABQL .Contact_strip__zESCv {
+        top: -8px
+    }
+}
+
+.Contact_ContactPage__fRTNN .Contact_contactBox__fABQL .Contact_strip__zESCv img {
+    width: 100%
+}
